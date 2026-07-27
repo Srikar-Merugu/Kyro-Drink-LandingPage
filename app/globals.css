@@ -1,0 +1,80 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+:root {
+  --font-space: 'Space Grotesk', sans-serif;
+  --font-jakarta: 'Plus Jakarta Sans', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background-color: #1D0070;
+  color: #FFE6EE;
+  font-family: var(--font-jakarta);
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1D0070;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FFB300;
+  border-radius: 4px;
+}
+
+/* Rotating Smiley Badge Keyframes */
+@keyframes spin-badge {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-badge {
+  animation: spin-badge 14s linear infinite;
+}
+
+/* Giant Reference Text */
+.text-giant-ref {
+  font-family: var(--font-space);
+  font-weight: 900;
+  font-size: clamp(80px, 17vw, 260px);
+  line-height: 0.82;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  color: #FFE6EE;
+}
+
+.text-giant-indigo {
+  font-family: var(--font-space);
+  font-weight: 900;
+  font-size: clamp(60px, 12vw, 180px);
+  line-height: 0.88;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  color: #1D0070;
+}
+
+/* Floating Brush Splatters */
+.brush-stroke {
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 9999px;
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
